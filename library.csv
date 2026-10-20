@@ -1,0 +1,5 @@
+compound_id,smiles,source
+aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,example
+salicylic_acid,O=C(O)c1ccccc1O,example
+caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,example
+ethanol,CCO,example
