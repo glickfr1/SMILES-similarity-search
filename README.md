@@ -84,3 +84,16 @@ This project is distributed under the **Creative Commons Attribution-NonCommerci
 ## Acknowledgment
 
 This software uses [RDKit](https://www.rdkit.org/), an open-source cheminformatics toolkit. RDKit is distributed under its own license; see the RDKit project for details.
+## Author and Attribution
+
+**Author:** J. Fraser Glickman  
+**Affiliation:** The Rockefeller University  
+**Contact:** fglickman@rockefeller.edu
+
+If you use this software in research, please acknowledge the software in your methods or other appropriate documentation and cite the repository.
+
+## License
+
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license. See the `LICENSE` file for details.
+
+Copyright © 2026 J. Fraser Glickman. All rights reserved except as expressly permitted under the applicable license.
