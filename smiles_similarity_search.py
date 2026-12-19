@@ -2,6 +2,12 @@
 """Search a compound library for molecules similar to query SMILES.
 
 Uses RDKit Morgan fingerprints (radius 2, 2048 bits) and Tanimoto similarity.
+
+Required Notice: Copyright (c) 2026 The Rockefeller University (https://www.rockefeller.edu/ddrc/)
+
+Distributed under the PolyForm Noncommercial License 1.0.0.
+See LICENSE.md, or https://polyformproject.org/licenses/noncommercial/1.0.0
+Commercial use requires a separate license from The Rockefeller University.
 """
 
 from __future__ import annotations

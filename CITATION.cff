@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "SMILES Similarity Search"
+abstract: >-
+  A command-line Python utility for finding compounds in a delimited chemical
+  library that meet a specified Tanimoto-similarity threshold relative to query
+  compounds. Uses RDKit Morgan fingerprints (radius 2, 2048 bits) and reports
+  every qualifying query-library pair, sorted by decreasing similarity.
+type: software
+authors:
+  - family-names: Glickman
+    given-names: J. Fraser
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    email: fglickman@rockefeller.edu
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Curreli
+    given-names: Francesca
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Carvallo-Torres
+    given-names: Loreto
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Larson
+    given-names: Chloe
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+repository-code: "https://github.com/glickfr62/SMILES-similarity-search"
+url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
+version: "1.0.0"
+date-released: "2026-12-18"
+# PolyForm Noncommercial 1.0.0 has no SPDX identifier, so `license-url` is used
+# in place of `license`. Both are valid CFF 1.2.0 fields.
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+keywords:
+  - cheminformatics
+  - similarity search
+  - Tanimoto
+  - Morgan fingerprints
+  - RDKit
+  - drug discovery
+identifiers:
+  - type: other
+    value: "RRID:SCR_020985"
+    description: "Fisher Drug Discovery Resource Center, The Rockefeller University"

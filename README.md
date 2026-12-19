@@ -1,5 +1,3 @@
-# SMILES-similarity-search
-A Python tool for chemical structure similarity searching using RDKit Morgan fingerprints (radius 2, 2048 bits) and Tanimoto similarity. Compare query compounds against a molecular library, apply a configurable similarity threshold, and export ranked matches to CSV.
 # SMILES Similarity Search
 
 A command-line Python utility for finding compounds in a delimited chemical library that meet a specified Tanimoto-similarity threshold relative to query compounds.
@@ -47,7 +45,7 @@ Options can be set without editing the script:
 python smiles_similarity_search.py \
   --query examples/query.csv \
   --library examples/library.csv \
-  --smiles-column SMILES \
+  --smiles-column smiles \
   --output results/similarity_results.csv \
   --threshold 0.80
 ```
@@ -70,10 +68,6 @@ Run the test suite from the repository root:
 python -m unittest discover -s tests -v
 ```
 
-## License
-
-This project is distributed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license. See [`LICENSE`](LICENSE) for the license text. The license permits sharing and adaptation for noncommercial purposes under its conditions; it does not grant permission for commercial use.
-
 ## Scientific and operational limitations
 
 - Similarity depends on the selected fingerprint representation and parameters.
@@ -84,16 +78,35 @@ This project is distributed under the **Creative Commons Attribution-NonCommerci
 ## Acknowledgment
 
 This software uses [RDKit](https://www.rdkit.org/), an open-source cheminformatics toolkit. RDKit is distributed under its own license; see the RDKit project for details.
-## Author and Attribution
 
-**Author:** J. Fraser Glickman  
-**Affiliation:** The Rockefeller University  
-**Contact:** fglickman@rockefeller.edu
+## Author and attribution
 
-If you use this software in research, please acknowledge the software in your methods or other appropriate documentation and cite the repository.
+Developed at the Fisher Drug Discovery Resource Center, The Rockefeller University, by J. Fraser Glickman, Francesca Curreli, Loreto Carvallo-Torres and Chloe Larson.
+
+Contact: fglickman@rockefeller.edu
+
+## Citation
+
+If this software contributes to your work, please cite it. A suggested methods sentence:
+
+> Chemical similarity searching was performed using SMILES Similarity Search v1.0.0 (Glickman JF, Curreli F, Carvallo-Torres L, Larson C; Fisher Drug Discovery Resource Center, The Rockefeller University; RRID:SCR_020985), using RDKit Morgan fingerprints (radius 2, 2048 bits) and Tanimoto similarity.
+
+Structured citation metadata is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button will generate APA or BibTeX from it.
+
+## Working with the DDRC
+
+This tool searches whatever library you give it. Searching against a curated screening collection, choosing a threshold suited to the question, and deciding what to do with the matches is the work that follows — and it is what the Fisher Drug Discovery Resource Center does.
+
+If that is your problem rather than this one, [get in touch](https://www.rockefeller.edu/ddrc/request-a-technical-consultation/).
 
 ## License
 
-This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license. See the `LICENSE` file for details.
+Copyright © 2026 The Rockefeller University.
 
-Copyright © 2026 J. Fraser Glickman. All rights reserved except as expressly permitted under the applicable license.
+This project is distributed under the **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)**. See [`LICENSE.md`](LICENSE.md) for the full license text.
+
+In short: you may use, modify and redistribute this software for any **noncommercial** purpose. Use by universities, academic medical centres, government institutions and other public research or nonprofit organizations is permitted regardless of how that work is funded.
+
+**Commercial use requires a separate license.** For commercial licensing, contact The Rockefeller University's Office of Technology Transfer.
+
+Note that this is a source-available, not an open-source, license: it restricts the field of use, so it does not meet the Open Source Initiative definition and GitHub will not display an open-source license badge for it.
