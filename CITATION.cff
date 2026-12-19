@@ -39,7 +39,14 @@ keywords:
   - Morgan fingerprints
   - RDKit
   - drug discovery
+doi: "10.5281/zenodo.25402109"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25402109"
+    description: "Concept DOI; always resolves to the latest archived version"
+  - type: doi
+    value: "10.5281/zenodo.25402110"
+    description: "Version DOI for v1.0.0"
   - type: other
     value: "RRID:SCR_020985"
     description: "Fisher Drug Discovery Resource Center, The Rockefeller University"
