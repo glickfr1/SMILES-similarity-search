@@ -83,7 +83,7 @@ This software uses [RDKit](https://www.rdkit.org/), an open-source cheminformati
 
 ## Author and attribution
 
-Developed at the Fisher Drug Discovery Resource Center, The Rockefeller University, by J. Fraser Glickman, Francesca Curreli, Loreto Carvallo-Torres and Chloe Larson.
+Developed at the Fisher Drug Discovery Resource Center, The Rockefeller University, by J. Fraser Glickman, Francesca Curreli, Loreto Carvallo Torres and Chloe Larson.
 
 Contact: fglickman@rockefeller.edu
 
@@ -91,7 +91,7 @@ Contact: fglickman@rockefeller.edu
 
 If this software contributes to your work, please cite it. A suggested methods sentence:
 
-> Chemical similarity searching was performed using SMILES Similarity Search v1.0.0 (Glickman JF, Curreli F, Carvallo-Torres L, Larson C; Fisher Drug Discovery Resource Center, The Rockefeller University; RRID:SCR_020985), DOI [10.5281/zenodo.25402109](https://doi.org/10.5281/zenodo.25402109), using RDKit Morgan fingerprints (radius 2, 2048 bits) and Tanimoto similarity.
+> Chemical similarity searching was performed using SMILES Similarity Search v1.0.0 (Glickman JF, Curreli F, Carvallo Torres L, Larson C; Fisher Drug Discovery Resource Center, The Rockefeller University; RRID:SCR_020985), DOI [10.5281/zenodo.25402109](https://doi.org/10.5281/zenodo.25402109), using RDKit Morgan fingerprints (radius 2, 2048 bits) and Tanimoto similarity.
 
 The DOI above is the concept DOI: it always resolves to the most recent archived version, and each release also has its own version DOI.
 
